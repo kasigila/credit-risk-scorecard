@@ -1,0 +1,5 @@
+amount_band,loans,bad_rate_percent
+under 2000,432,28.0
+2000 to 4999,380,26.6
+5000 to 9999,148,36.5
+10000 and over,40,60.0

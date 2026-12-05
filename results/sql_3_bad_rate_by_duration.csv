@@ -1,0 +1,5 @@
+duration_band,loans,bad_rate_percent,avg_credit_amount
+up to 12 months,359,21.2,1811.0
+13 to 24 months,411,29.7,2924.0
+25 to 36 months,143,39.9,5274.0
+over 36 months,87,51.7,7646.0
